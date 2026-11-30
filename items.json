@@ -1,171 +1,160 @@
 {
-  "updated": "2026-11-23T15:26:46.884Z",
+  "updated": "2026-11-30T19:48:14.290Z",
   "items": [
+    {
+      "cat": "innovation",
+      "label": "INNOVATION",
+      "fresh": "< 24 H · FLASH",
+      "title": "Embraer : certification pionnière pour le décollage automatique",
+      "city": "Brésil · 30 nov.",
+      "copy": "L'autorité aéronautique brésilienne (ANAC) a certifié le système de décollage automatique EATS sur l'E195-E2 d'Embraer. Il s'agit d'une première mondiale sur un avion de transport commercial.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-11-30-decollage-automatique-le195-e2-dembraer-recoit-une-certification-inedite-de-lanac-5279547.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-LATAM-E195-E2-au-sol-source-Theo-Moreira-Embraer.jpg"
+    },
     {
       "cat": "securite",
       "label": "SÉCURITÉ",
       "fresh": "< 24 H · FLASH",
-      "title": "Air Niugini : alerte feu moteur et évacuation d'urgence à Davao",
-      "city": "Philippines · 21 nov.",
-      "copy": "Un Boeing 767-300ER d'Air Niugini transportant 137 passagers a dû se poser en urgence à Davao suite à une alerte d'incendie sur le moteur droit. L'ensemble des passagers a été évacué en sécurité par les toboggans.",
+      "title": "Korean Air teste une application contre l'apnée du sommeil",
+      "city": "Corée du Sud · 30 nov.",
+      "copy": "Korean Air déploie un dispositif smartphone pour dépister l'apnée du sommeil chez ses pilotes et navigants. La compagnie souhaite prévenir la fatigue et renforcer la sécurité des vols.",
       "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-23-air-niugini-un-boeing-767-de-35-ans-evacue-par-toboggans-a-davao-apres-une-alerte-feu-moteur-5279288.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-Air-Nuigini-767-300-pneus-degonfles_Source-The-Aviation-Herald.jpg"
+      "url": "https://www.air-journal.fr/2026-11-30-fatigue-des-equipages-korean-air-depiste-lapnee-du-sommeil-avec-une-application-5279546.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-Korean-Air-A350-1000_Source-Korean-Air.jpg"
+    },
+    {
+      "cat": "industrie",
+      "label": "INDUSTRIE",
+      "fresh": "RÉCENT",
+      "title": "Un panda géant acheminé par Sichuan Airlines vers Bruxelles",
+      "city": "Belgique · 28 nov.",
+      "copy": "Un Airbus A330-200 de Sichuan Airlines s'est posé à Brussels Airport avec la femelle panda géant Ran Ran. L'animal a ensuite rejoint le parc animalier Pairi Daiza.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-11-30-sichuan-airlines-achemine-le-panda-geant-ran-ran-a-brussels-airport-via-moscou-5279539.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-fret-cargaison-panda_Sichian-Airlines-fret-Source-Brussels-Airport.jpg"
+    },
+    {
+      "cat": "technique",
+      "label": "TECHNIQUE",
+      "fresh": "RÉCENT",
+      "title": "FTL Airlines lance son Airbus A330 cargo entre Paris et Hanoï",
+      "city": "France · 20 nov.",
+      "copy": "La compagnie française FTL Airlines a mis en service son premier A330-300P2F tout-cargo d'une capacité de 62 tonnes. Le vol inaugural a relié Paris à la capitale vietnamienne.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-11-30-fret-aerien-la-francaise-ftl-airlines-deploie-son-a330-300p2f-entre-paris-et-hanoi-5279531.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-FTL-Airlinres-A330-200-P2F_Source-FTL-Airlines.jpg"
+    },
+    {
+      "cat": "formation",
+      "label": "FORMATION",
+      "fresh": "RÉCENT",
+      "title": "TaxBill automatise la déclaration d'impôts des navigants",
+      "city": "France · 30 nov.",
+      "copy": "Développé par un pilote de ligne, l'outil TaxBill simplifie le calcul des frais réels pour le personnel navigant. Il extrait les plannings et génère automatiquement les montants à déclarer.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-11-30-frais-reels-des-personnels-navigants-taxbill-simplifie-la-declaration-dimpots-5279276.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-frais-reels-comptabilite-fiscalite-personnel-navigant-source-Taxbill.jpg"
     },
     {
       "cat": "innovation",
       "label": "INNOVATION",
-      "fresh": "RÉCENT",
-      "title": "Archer et Disney dévoilent un taxi volant Midnight aux couleurs d'Avengers",
-      "city": "Las Vegas · 19 nov.",
-      "copy": "Le constructeur d'eVTOL Archer s'est associé à Disney Imagineering pour présenter une livrée spéciale au Grand Prix de F1. Derrière ce coup de communication se cache un partenariat d'études de recherche et développement.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-23-insolite-archer-sassocie-a-disney-imagineering-et-devoile-un-taxi-volant-aux-couleurs-des-avengers-5279285.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-taxi-electrique-eVTOL-midnight-source-archer-aviation.jpg"
-    },
-    {
-      "cat": "passager",
-      "label": "PASSAGER",
       "fresh": "< 24 H · FLASH",
-      "title": "Ryanair ajoute 188 000 sièges vers la France pour les fêtes de Noël",
-      "city": "France · 23 nov.",
-      "copy": "Pour répondre à la forte demande festive, Ryanair renforce sa capacité globale avec 188 000 sièges additionnels reliant la France à l'Europe. La compagnie vise environ 700 000 voyageurs durant cette période.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-23-noel-2026-ryanair-met-le-cap-sur-la-france-avec-188-000-sieges-de-plus-5279284.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/Air-Journal-Ryanair-737-Tanger-Maroc-source-AJ.jpg"
-    },
-    {
-      "cat": "industrie",
-      "label": "INDUSTRIE",
-      "fresh": "RÉCENT",
-      "title": "Airbus fixera le lancement des versions allongées des A220 et A350 d'ici un an",
-      "city": "Toulouse · 18 nov.",
-      "copy": "Airbus tranchera dans les douze prochains mois concernant l'étirement potentiel des fuselage de l'A220 et de l'A350. C'est la première fois qu'un calendrier officiel de décision est rendu public par la direction.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-23-airbus-a220-et-a350-allonges-la-decision-de-lancement-attendue-dici-douze-mois-5279283.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-FAL-Airbus-A350-1000ULR-source-Qantas.jpg"
-    },
-    {
-      "cat": "passager",
-      "label": "PASSAGER",
-      "fresh": "RÉCENT",
-      "title": "British Airways lance de nouvelles liaisons européennes pour l'été 2027",
-      "city": "Royaume-Uni · 23 nov.",
-      "copy": "British Airways annonce l'ouverture d'une ligne directe entre Londres-Heathrow et Bergen. De plus, sa filiale BA Cityflyer assurera des vols saisonniers de Glasgow vers Nice.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-23-british-airways-devoile-ses-nouveautes-europeennes-pour-lete-2027-dont-nice-depuis-glasgow-5279272.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-Embraer-E190-aeroport-londres-London-City-vol-au-dessus-Canary-Wharf-source-British-Airways.jpg"
-    },
-    {
-      "cat": "industrie",
-      "label": "INDUSTRIE",
-      "fresh": "< 24 H · FLASH",
-      "title": "Cessation probable des opérations pour la compagnie espagnole Plus Ultra",
-      "city": "Espagne · 23 nov.",
-      "copy": "La compagnie aérienne long-courrier Plus Ultra Líneas Aéreas semble avoir interrompu l'ensemble de ses vols le 23 novembre 2026. La faillite opérationnelle de l'opérateur espagnol se précise.",
+      "title": "Isar Aerospace dévoile le lanceur lourd réutilisable Spectrum",
+      "city": "Allemagne · 30 nov.",
+      "copy": "La société allemande Isar Aerospace a présenté Spectrum Super Heavy, un projet de fusée réutilisable d'une capacité de 50 tonnes. Ce lanceur vise à renforcer l'autonomie spatiale européenne.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/spains-plus-ultra-may-have-operated-final-flight-ceased-operations",
+      "url": "https://www.aerotime.aero/articles/germanys-isar-aerospace-unveils-50-ton-reusable-super-heavy-rocket",
+      "img": ""
+    },
+    {
+      "cat": "passager",
+      "label": "PASSAGER",
+      "fresh": "< 24 H · FLASH",
+      "title": "AnimaWings suspend l'ensemble de ses vols jusqu'en mars 2027",
+      "city": "Roumanie · 30 nov.",
+      "copy": "La compagnie aérienne roumaine AnimaWings annule tous ses vols programmés entre début 2026 et mars 2027. Cette décision prolonge l'interruption complète de ses opérations commercialisées.",
+      "src": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/animawings-cancels-flights-march-2027",
       "img": ""
     },
     {
       "cat": "securite",
       "label": "SÉCURITÉ",
       "fresh": "RÉCENT",
-      "title": "Un Mirage 2000 ukrainien détruit un drone à réaction au canon",
-      "city": "Ukraine · 23 nov.",
-      "copy": "L'armée de l'air ukrainienne a diffusé les images de l'interception réussie d'un drone propulsé par réacteur. L'appareil de fabrication française Mirage 2000 a abattu sa cible directement au canon.",
+      "title": "Le Japon étudie des missiles tirés depuis des avions de transport",
+      "city": "Japon · 30 nov.",
+      "copy": "Le gouvernement japonais envisage d'équiper ses avions de transport militaire de missiles de croisière larguables à l'horizon 2029. Cette capacité vise à accroître la portée de sa défense aérienne.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/ukraine-mirage-2000-cannon-drone-interception-video",
-      "img": "https://www.aerotime.aero/images/2026/01/Ukrainian-pilot-walking-towards-Mirage-2000-fighter-jet-1200x800.jpg"
+      "url": "https://www.aerotime.aero/articles/japan-transport-aircraft-cruise-missiles-2029",
+      "img": "https://www.aerotime.aero/images/the_rapid_dragon_system_being_demonstrated_in_new_mexico-1024x683.jpg"
     },
     {
-      "cat": "industrie",
-      "label": "INDUSTRIE",
+      "cat": "securite",
+      "label": "SÉCURITÉ",
       "fresh": "RÉCENT",
-      "title": "JSX rachète New Pacific Airways pour relancer ses activités aériennes",
-      "city": "États-Unis · 23 nov.",
-      "copy": "L'opérateur de vols charters régionaux JSX a finalisé l'acquisition de la jeune compagnie en difficulté New Pacific Airways. JSX prévoit de remettre l'entreprise rapidement en exploitation.",
+      "title": "L'Ukraine montre son premier avion radar suédois ASC 890",
+      "city": "Ukraine · 30 nov.",
+      "copy": "L'armée de l'air ukrainienne a publié de premières images de son avion de détection avancée ASC 890 fourni par la Suède. L'appareil est officiellement entré en service opérationnel.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/jsx-to-bring-new-pacific-airways-back-into-operation-after-acquisition",
-      "img": "https://www.aerotime.aero/images/2026/07/Executive-Spotlight-1920x1200-Alex-Wilcox-80x80.jpg.webp"
-    },
-    {
-      "cat": "technique",
-      "label": "TECHNIQUE",
-      "fresh": "RÉCENT",
-      "title": "Entraînement de Rafale et F-35A sur autoroute lors d'un exercice en Finlande",
-      "city": "Finlande · 23 nov.",
-      "copy": "Des chasseurs F-35A néerlandais et des Rafale français ont effectué des opérations depuis une section autoroutière à Jännevirta. Ces manœuvres s'inscrivent dans le cadre de l'exercice militaire Protective Fence 26.",
-      "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/dutch-f35-french-rafale-finnish-highway-exercise",
-      "img": "https://www.aerotime.aero/images/2026/11/Royal-Netherlands-Air-and-Space-Force-F-35A-fighters-operate-from-the-Jannevirta-highway-strip-in-Finland-during-Protective-Fence-26-in-November-2026.jpg"
-    },
-    {
-      "cat": "technique",
-      "label": "TECHNIQUE",
-      "fresh": "RÉCENT",
-      "title": "Joramco accélère son expansion avec de nouveaux hangars de maintenance",
-      "city": "Jordanie · 23 nov.",
-      "copy": "Le spécialiste de la maintenance aéronautique Joramco modernise ses infrastructures et prépare la construction de nouveaux hangars. L'entreprise souhaite renforcer son positionnement mondial dans le secteur de la MRO.",
-      "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/joramco-expansion-hangar-mro-digital-technology",
-      "img": ""
+      "url": "https://www.aerotime.aero/articles/ukraine-swedish-asc-890-radar-aircraft-first-footage",
+      "img": "https://www.aerotime.aero/images/2026/11/A-Saab-Gripen-E-fires-a-Meteor-beyond-visual-range-air-to-air-missile-1200x800.jpg"
     }
   ],
   "lexicon": [
     {
-      "term": "eVTOL",
-      "def": "Sigle anglais pour Electric Vertical Take-Off and Landing (aéronef électrique à décollage et atterrissage verticaux). Il désigne une nouvelle catégorie d'appareils destinés au transport urbain et périurbain."
+      "term": "EATS",
+      "def": "Le système de décollage automatique développé par Embraer (Embraer Auto Takeoff System). Il s'agit d'une fonction logicielle qui automatise le pilotage lors de la phase de décollage pour optimiser les performances."
     },
     {
-      "term": "Livrée",
-      "def": "Ensemble du schéma de peinture, des couleurs et des motifs appliqués sur le fuselage d'un aéronef. Elle permet d'identifier visuellement une compagnie aérienne ou une opération commerciale spécifique."
+      "term": "P2F",
+      "def": "Acronyme signifiant 'Passenger to Freighter' (conversion de passager à cargo). Il désigne un avion de ligne réaménagé en avion de fret pour le transport exclusif de marchandises."
     },
     {
-      "term": "767-300ER",
-      "def": "Version à rayon d'action étendu (Extended Range) de l'avion long-courrier bimoteur Boeing 767-300. Il dispose de réservoirs de carburant agrandis pour effectuer de longs trajets transocéaniques."
+      "term": "PNT / PNC",
+      "def": "Abréviations désignant respectivement le Personnel Navigant Technique (les pilotes) et le Personnel Navigant Commercial (les hôtesses et stewards) qui composent l'équipage à bord."
     },
     {
-      "term": "MRO",
-      "def": "Acronyme signifiant Maintenance, Repair and Overhaul (Maintenance, Réparation et Révision). Il englobe toutes les activités techniques et d'inspection nécessaires pour garantir la navigabilité continue des avions."
+      "term": "ANAC",
+      "def": "L'Agence nationale de l'aviation civile du Brésil. C'est l'organisme public responsable de la régulation, de la certification des aéronefs et de la sécurité aérienne dans le pays."
     }
   ],
   "stat": {
-    "big": "+188 000",
-    "text": "Il s'agit du nombre de sièges supplémentaires mis en vente par la compagnie Ryanair vers la France pour Noël 2026. L'opérateur s'attend à transporter près de 700 000 passagers sur cette période."
+    "big": "62 t",
+    "text": "Il s'agit de la capacité d'emport de marchandises du premier Airbus A330-300P2F de la compagnie française FTL Airlines. Cet avion cargo vient d'effectuer son premier vol commercial entre Paris et Hanoï."
   },
   "sources": [
     {
-      "label": "Air Journal — Incident évacuation Air Niugini",
-      "url": "https://www.air-journal.fr/2026-11-23-air-niugini-un-boeing-767-de-35-ans-evacue-par-toboggans-a-davao-apres-une-alerte-feu-moteur-5279288.html"
+      "label": "Air Journal — Certification EATS Embraer",
+      "url": "https://www.air-journal.fr/2026-11-30-decollage-automatique-le195-e2-dembraer-recoit-une-certification-inedite-de-lanac-5279547.html"
     },
     {
-      "label": "Air Journal — Collaboration Archer et Disney Imagineering",
-      "url": "https://www.air-journal.fr/2026-11-23-insolite-archer-sassocie-a-disney-imagineering-et-devoile-un-taxi-volant-aux-couleurs-des-avengers-5279285.html"
+      "label": "Air Journal — Korean Air apnée du sommeil",
+      "url": "https://www.air-journal.fr/2026-11-30-fatigue-des-equipages-korean-air-depiste-lapnee-du-sommeil-avec-une-application-5279546.html"
     },
     {
-      "label": "Air Journal — Programme Noël Ryanair en France",
-      "url": "https://www.air-journal.fr/2026-11-23-noel-2026-ryanair-met-le-cap-sur-la-france-avec-188-000-sieges-de-plus-5279284.html"
+      "label": "Air Journal — Sichuan Airlines fret panda",
+      "url": "https://www.air-journal.fr/2026-11-30-sichuan-airlines-achemine-le-panda-geant-ran-ran-a-brussels-airport-via-moscou-5279539.html"
     },
     {
-      "label": "Air Journal — Calendrier décisions Airbus A220 et A350",
-      "url": "https://www.air-journal.fr/2026-11-23-airbus-a220-et-a350-allonges-la-decision-de-lancement-attendue-dici-douze-mois-5279283.html"
+      "label": "Air Journal — FTL Airlines A330-300P2F",
+      "url": "https://www.air-journal.fr/2026-11-30-fret-aerien-la-francaise-ftl-airlines-deploie-son-a330-300p2f-entre-paris-et-hanoi-5279531.html"
     },
     {
-      "label": "Air Journal — Nouveautés réseau British Airways 2027",
-      "url": "https://www.air-journal.fr/2026-11-23-british-airways-devoile-ses-nouveautes-europeennes-pour-lete-2027-dont-nice-depuis-glasgow-5279272.html"
+      "label": "Air Journal — TaxBill frais réels",
+      "url": "https://www.air-journal.fr/2026-11-30-frais-reels-des-personnels-navigants-taxbill-simplifie-la-declaration-dimpots-5279276.html"
     },
     {
-      "label": "AeroTime — Interception drone Mirage 2000",
-      "url": "https://www.aerotime.aero/articles/ukraine-mirage-2000-cannon-drone-interception-video"
+      "label": "AeroTime — Isar Aerospace Spectrum Super Heavy",
+      "url": "https://www.aerotime.aero/articles/germanys-isar-aerospace-unveils-50-ton-reusable-super-heavy-rocket"
     },
     {
-      "label": "AeroTime — Acquisition New Pacific Airways par JSX",
-      "url": "https://www.aerotime.aero/articles/jsx-to-bring-new-pacific-airways-back-into-operation-after-acquisition"
+      "label": "AeroTime — AnimaWings annulation vols",
+      "url": "https://www.aerotime.aero/articles/animawings-cancels-flights-march-2027"
     },
     {
-      "label": "AeroTime — Exercice militaire F-35 et Rafale en Finlande",
-      "url": "https://www.aerotime.aero/articles/dutch-f35-french-rafale-finnish-highway-exercise"
+      "label": "AeroTime — Japon missiles de croisière",
+      "url": "https://www.aerotime.aero/articles/japan-transport-aircraft-cruise-missiles-2029"
     }
   ]
 }
