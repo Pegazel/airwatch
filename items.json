@@ -1,160 +1,156 @@
 {
-  "updated": "2026-11-30T19:48:14.290Z",
+  "updated": "2026-12-07T16:22:39.833Z",
   "items": [
-    {
-      "cat": "innovation",
-      "label": "INNOVATION",
-      "fresh": "< 24 H · FLASH",
-      "title": "Embraer : certification pionnière pour le décollage automatique",
-      "city": "Brésil · 30 nov.",
-      "copy": "L'autorité aéronautique brésilienne (ANAC) a certifié le système de décollage automatique EATS sur l'E195-E2 d'Embraer. Il s'agit d'une première mondiale sur un avion de transport commercial.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-30-decollage-automatique-le195-e2-dembraer-recoit-une-certification-inedite-de-lanac-5279547.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-LATAM-E195-E2-au-sol-source-Theo-Moreira-Embraer.jpg"
-    },
-    {
-      "cat": "securite",
-      "label": "SÉCURITÉ",
-      "fresh": "< 24 H · FLASH",
-      "title": "Korean Air teste une application contre l'apnée du sommeil",
-      "city": "Corée du Sud · 30 nov.",
-      "copy": "Korean Air déploie un dispositif smartphone pour dépister l'apnée du sommeil chez ses pilotes et navigants. La compagnie souhaite prévenir la fatigue et renforcer la sécurité des vols.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-30-fatigue-des-equipages-korean-air-depiste-lapnee-du-sommeil-avec-une-application-5279546.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-Korean-Air-A350-1000_Source-Korean-Air.jpg"
-    },
     {
       "cat": "industrie",
       "label": "INDUSTRIE",
-      "fresh": "RÉCENT",
-      "title": "Un panda géant acheminé par Sichuan Airlines vers Bruxelles",
-      "city": "Belgique · 28 nov.",
-      "copy": "Un Airbus A330-200 de Sichuan Airlines s'est posé à Brussels Airport avec la femelle panda géant Ran Ran. L'animal a ensuite rejoint le parc animalier Pairi Daiza.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-30-sichuan-airlines-achemine-le-panda-geant-ran-ran-a-brussels-airport-via-moscou-5279539.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-fret-cargaison-panda_Sichian-Airlines-fret-Source-Brussels-Airport.jpg"
-    },
-    {
-      "cat": "technique",
-      "label": "TECHNIQUE",
-      "fresh": "RÉCENT",
-      "title": "FTL Airlines lance son Airbus A330 cargo entre Paris et Hanoï",
-      "city": "France · 20 nov.",
-      "copy": "La compagnie française FTL Airlines a mis en service son premier A330-300P2F tout-cargo d'une capacité de 62 tonnes. Le vol inaugural a relié Paris à la capitale vietnamienne.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-30-fret-aerien-la-francaise-ftl-airlines-deploie-son-a330-300p2f-entre-paris-et-hanoi-5279531.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-FTL-Airlinres-A330-200-P2F_Source-FTL-Airlines.jpg"
-    },
-    {
-      "cat": "formation",
-      "label": "FORMATION",
-      "fresh": "RÉCENT",
-      "title": "TaxBill automatise la déclaration d'impôts des navigants",
-      "city": "France · 30 nov.",
-      "copy": "Développé par un pilote de ligne, l'outil TaxBill simplifie le calcul des frais réels pour le personnel navigant. Il extrait les plannings et génère automatiquement les montants à déclarer.",
-      "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-11-30-frais-reels-des-personnels-navigants-taxbill-simplifie-la-declaration-dimpots-5279276.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-frais-reels-comptabilite-fiscalite-personnel-navigant-source-Taxbill.jpg"
-    },
-    {
-      "cat": "innovation",
-      "label": "INNOVATION",
       "fresh": "< 24 H · FLASH",
-      "title": "Isar Aerospace dévoile le lanceur lourd réutilisable Spectrum",
-      "city": "Allemagne · 30 nov.",
-      "copy": "La société allemande Isar Aerospace a présenté Spectrum Super Heavy, un projet de fusée réutilisable d'une capacité de 50 tonnes. Ce lanceur vise à renforcer l'autonomie spatiale européenne.",
-      "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/germanys-isar-aerospace-unveils-50-ton-reusable-super-heavy-rocket",
-      "img": ""
+      "title": "AirBaltic : la justice lettone ne trouve aucune infraction administrative",
+      "city": "Lettonie · 7 déc.",
+      "copy": "Le parquet général de Lettonie a conclu son enquête sans déceler d'illégalité dans les choix de la direction d'airBaltic. Les autorités ont précisé qu'il ne leur appartenait pas de juger la rentabilité économique des décisions prises.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-12-07-airbaltic-la-justice-lettone-ne-trouve-rien-dillegal-dans-la-gestion-de-la-compagnie-5280358.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-flotte-Airbus-A220-300-source-aeroport-airBaltic.jpg"
     },
     {
       "cat": "passager",
       "label": "PASSAGER",
       "fresh": "< 24 H · FLASH",
-      "title": "AnimaWings suspend l'ensemble de ses vols jusqu'en mars 2027",
-      "city": "Roumanie · 30 nov.",
-      "copy": "La compagnie aérienne roumaine AnimaWings annule tous ses vols programmés entre début 2026 et mars 2027. Cette décision prolonge l'interruption complète de ses opérations commercialisées.",
+      "title": "Fêtes de fin d'année : fort engouement pour la montagne et l'international",
+      "city": "France · 7 déc.",
+      "copy": "Les réservations de fin d'année placent les stations alpines en tête des choix des voyageurs internationaux. Côté départs depuis la France, Londres et la Thaïlande restent très prisées malgré des risques de grève dans les aéroports parisiens.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-12-07-noel-et-nouvel-an-la-montagne-francaise-seduit-la-thailande-et-londres-tirent-les-envies-dailleurs-5280354.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-montagne-alpes-Bombardier-De-Havilland-DASH-DHC-8-Q400-en-vol-source-SkyAlps.jpg"
+    },
+    {
+      "cat": "passager",
+      "label": "PASSAGER",
+      "fresh": "< 24 H · FLASH",
+      "title": "China Eastern ouvre une ligne Shanghai-Santiago via Auckland",
+      "city": "Chine / Chili · 7 déc.",
+      "copy": "China Eastern Airlines renforcera sa présence en Amérique du Sud à partir de mai 2027 avec une nouvelle route reliant Shanghai à Santiago du Chili avec escale en Nouvelle-Zélande. Cette liaison proposera deux fréquences hebdomadaires.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-12-07-china-eastern-relie-la-chine-au-chili-via-auckland-un-second-pont-aerien-vers-lamerique-du-sud-5280350.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-boeing-777-300er-source-China-Eastern-Airlines.jpg"
+    },
+    {
+      "cat": "industrie",
+      "label": "INDUSTRIE",
+      "fresh": "< 24 H · FLASH",
+      "title": "Salon de Zhuhai : Comac engrange 250 commandes mais peine à livrer",
+      "city": "Chine · 7 déc.",
+      "copy": "L'avionneur chinois Comac a annoncé dès l'ouverture du salon 210 commandes de C919 et 40 de C909, principalement portées par des loueurs locaux. Le rythme faible des livraisons cette année nuance toutefois cette annonce commerciale.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-12-07-salon-de-zhuhai-comac-annonce-des-commandes-pourjusqua-210-c919-et-40-c909-avec-des-livraisons-qui-restent-a-la-traine-5280348.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-C929-gros-porteur-COMAC_Source-Comac-UAC.jpg"
+    },
+    {
+      "cat": "innovation",
+      "label": "INNOVATION",
+      "fresh": "RÉCENT",
+      "title": "La Royal Navy lancera le drone de combat Talon depuis ses porte-avions dès 2027",
+      "city": "Royaume-Uni · 7 déc.",
+      "copy": "La marine britannique prévoit de tester le démonstrateur de drone de combat à réaction Talon de Northrop Grumman sur ses porte-avions de classe Queen Elizabeth. Ces essais visent à intégrer des aéronefs non pilotés aux opérations navales.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/animawings-cancels-flights-march-2027",
-      "img": ""
+      "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027",
+      "img": "https://www.aerotime.aero/images/2026/12/Northrop-Grummans-YFQ-48A-Talon-Blue-collaborative-combat-aircraft-demonstrator-1200x800.webp"
+    },
+    {
+      "cat": "technique",
+      "label": "TECHNIQUE",
+      "fresh": "RÉCENT",
+      "title": "China Southern choisit les moteurs CFM LEAP-1A pour 63 Airbus A320neo",
+      "city": "Chine · 7 déc.",
+      "copy": "La compagnie aérienne China Southern a sélectionné les réacteurs LEAP-1A produits par CFM International pour équiper sa nouvelle flotte d'Airbus de la famille A320neo. Cet accord commercial renforce le partenariat historique entre le motoriste et le transporteur.",
+      "src": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
+      "img": "https://www.aerotime.aero/images/2026/12/China-Southern-CFM-signing-ceremony-1200x800.jpg"
     },
     {
       "cat": "securite",
       "label": "SÉCURITÉ",
       "fresh": "RÉCENT",
-      "title": "Le Japon étudie des missiles tirés depuis des avions de transport",
-      "city": "Japon · 30 nov.",
-      "copy": "Le gouvernement japonais envisage d'équiper ses avions de transport militaire de missiles de croisière larguables à l'horizon 2029. Cette capacité vise à accroître la portée de sa défense aérienne.",
+      "title": "Escale mystérieuse d'un Boeing 757 du gouvernement américain à Moscou",
+      "city": "Russie · 7 déc.",
+      "copy": "Un Boeing 757-200 exploité par le Département de la Justice des États-Unis s'est posé pendant environ une heure dans la capitale russe. Les motifs précis de ce bref atterrissage n'ont pas été communiqués officiellement.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/japan-transport-aircraft-cruise-missiles-2029",
-      "img": "https://www.aerotime.aero/images/the_rapid_dragon_system_being_demonstrated_in_new_mexico-1024x683.jpg"
+      "url": "https://www.aerotime.aero/articles/why-was-a-us-government-757-in-moscow-for-an-hour-nobody-is-saying",
+      "img": "https://www.aerotime.aero/images/2026/12/Department-of-Justice-Boeing-757-223-N874TW-1200x800.jpg"
     },
     {
       "cat": "securite",
       "label": "SÉCURITÉ",
       "fresh": "RÉCENT",
-      "title": "L'Ukraine montre son premier avion radar suédois ASC 890",
-      "city": "Ukraine · 30 nov.",
-      "copy": "L'armée de l'air ukrainienne a publié de premières images de son avion de détection avancée ASC 890 fourni par la Suède. L'appareil est officiellement entré en service opérationnel.",
+      "title": "Les F-16 ukrainiens interceptent 40 % des drones Shahed à réaction",
+      "city": "Ukraine · 7 déc.",
+      "copy": "Selon le commandement des forces armées ukrainiennes, les chasseurs F-16 abattent près de quatre drones russes sur dix parmi les modèles Shahed à turboréacteur. L'appareil confirme son efficacité en soutien de la défense antiaérienne.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/ukraine-swedish-asc-890-radar-aircraft-first-footage",
-      "img": "https://www.aerotime.aero/images/2026/11/A-Saab-Gripen-E-fires-a-Meteor-beyond-visual-range-air-to-air-missile-1200x800.jpg"
+      "url": "https://www.aerotime.aero/articles/ukraine-f16-russia-jet-powered-shahed-drones",
+      "img": "https://www.aerotime.aero/images/2026/01/2024-08-04T134450Z_917434713_RC2W89AHQB05_RTRMADP_3_UKRAINE-CRISIS-F16-1400x934-1-1200x800.jpg"
+    },
+    {
+      "cat": "formation",
+      "label": "FORMATION",
+      "fresh": "RÉCENT",
+      "title": "Pénurie de contrôleurs aériens : la nécessité d'intensifier le recrutement",
+      "city": "International · 7 déc.",
+      "copy": "La sécurité des vols dépend directement de la gestion de l'espace aérien par la profession de contrôleur aérien. La pénurie d'effectifs actuelle impose l'accélération des campagnes de recrutement et de formation globale.",
+      "src": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/air-traffic-controller-shortage-why-atc-recruitment-cannot-wait",
+      "img": "https://www.aerotime.aero/images/2026/12/airport-control-tower-command-center-with-equipmen-2026-09-23-00-31-29-utc-1-1200x800.jpg"
     }
   ],
   "lexicon": [
     {
-      "term": "EATS",
-      "def": "Le système de décollage automatique développé par Embraer (Embraer Auto Takeoff System). Il s'agit d'une fonction logicielle qui automatise le pilotage lors de la phase de décollage pour optimiser les performances."
+      "term": "C919",
+      "def": "Avion de ligne monocouloir moyen-courrier développé par l'avionneur chinois COMAC pour concurrencer l'Airbus A320 et le Boeing 737. Il constitue la vitrine technologique de l'industrie aéronautique civile chinoise."
     },
     {
-      "term": "P2F",
-      "def": "Acronyme signifiant 'Passenger to Freighter' (conversion de passager à cargo). Il désigne un avion de ligne réaménagé en avion de fret pour le transport exclusif de marchandises."
+      "term": "LEAP-1A",
+      "def": "Moteur turboréacteur de nouvelle génération produit par la coentreprise CFM International. Il équipe la famille d'avions de ligne Airbus A320neo et permet de réduire la consommation de carburant et les émissions par rapport aux générations précédentes."
     },
     {
-      "term": "PNT / PNC",
-      "def": "Abréviations désignant respectivement le Personnel Navigant Technique (les pilotes) et le Personnel Navigant Commercial (les hôtesses et stewards) qui composent l'équipage à bord."
+      "term": "ATC",
+      "def": "Sigle désignant le contrôle de la circulation aérienne (Air Traffic Control). Ce service assure la fluidité et la sécurité des mouvements d'aéronefs au sol et en vol."
     },
     {
-      "term": "ANAC",
-      "def": "L'Agence nationale de l'aviation civile du Brésil. C'est l'organisme public responsable de la régulation, de la certification des aéronefs et de la sécurité aérienne dans le pays."
+      "term": "Drone de combat",
+      "def": "Aéronef militaire télécommandé ou autonome conçu pour exécuter des missions de reconnaissance ou de frappe armée. Ces appareils permettent d'opérer dans des zones à risque sans exposer directement d'équipage humain."
     }
   ],
   "stat": {
-    "big": "62 t",
-    "text": "Il s'agit de la capacité d'emport de marchandises du premier Airbus A330-300P2F de la compagnie française FTL Airlines. Cet avion cargo vient d'effectuer son premier vol commercial entre Paris et Hanoï."
+    "big": "40%",
+    "text": "Les chasseurs F-16 ukrainiens détruisent désormais 40 % des drones Shahed à réaction lancés par la Russie. Ce chiffre publié par le commandement armé illustre le rôle clé de ces aéronefs dans la protection du territoire."
   },
   "sources": [
     {
-      "label": "Air Journal — Certification EATS Embraer",
-      "url": "https://www.air-journal.fr/2026-11-30-decollage-automatique-le195-e2-dembraer-recoit-une-certification-inedite-de-lanac-5279547.html"
+      "label": "Air Journal — Audit judiciaire d'airBaltic",
+      "url": "https://www.air-journal.fr/2026-12-07-airbaltic-la-justice-lettone-ne-trouve-rien-dillegal-dans-la-gestion-de-la-compagnie-5280358.html"
     },
     {
-      "label": "Air Journal — Korean Air apnée du sommeil",
-      "url": "https://www.air-journal.fr/2026-11-30-fatigue-des-equipages-korean-air-depiste-lapnee-du-sommeil-avec-une-application-5279546.html"
+      "label": "Air Journal — Commandes de Comac au salon de Zhuhai",
+      "url": "https://www.air-journal.fr/2026-12-07-salon-de-zhuhai-comac-annonce-des-commandes-pourjusqua-210-c919-et-40-c909-avec-des-livraisons-qui-restent-a-la-traine-5280348.html"
     },
     {
-      "label": "Air Journal — Sichuan Airlines fret panda",
-      "url": "https://www.air-journal.fr/2026-11-30-sichuan-airlines-achemine-le-panda-geant-ran-ran-a-brussels-airport-via-moscou-5279539.html"
+      "label": "Air Journal — Nouvelle ligne China Eastern vers le Chili",
+      "url": "https://www.air-journal.fr/2026-12-07-china-eastern-relie-la-chine-au-chili-via-auckland-un-second-pont-aerien-vers-lamerique-du-sud-5280350.html"
     },
     {
-      "label": "Air Journal — FTL Airlines A330-300P2F",
-      "url": "https://www.air-journal.fr/2026-11-30-fret-aerien-la-francaise-ftl-airlines-deploie-son-a330-300p2f-entre-paris-et-hanoi-5279531.html"
+      "label": "AeroTime — Démonstrateur de drone Talon sur porte-avions",
+      "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027"
     },
     {
-      "label": "Air Journal — TaxBill frais réels",
-      "url": "https://www.air-journal.fr/2026-11-30-frais-reels-des-personnels-navigants-taxbill-simplifie-la-declaration-dimpots-5279276.html"
+      "label": "AeroTime — Accord China Southern et CFM International",
+      "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft"
     },
     {
-      "label": "AeroTime — Isar Aerospace Spectrum Super Heavy",
-      "url": "https://www.aerotime.aero/articles/germanys-isar-aerospace-unveils-50-ton-reusable-super-heavy-rocket"
+      "label": "AeroTime — Interceptions de drones Shahed par F-16",
+      "url": "https://www.aerotime.aero/articles/ukraine-f16-russia-jet-powered-shahed-drones"
     },
     {
-      "label": "AeroTime — AnimaWings annulation vols",
-      "url": "https://www.aerotime.aero/articles/animawings-cancels-flights-march-2027"
-    },
-    {
-      "label": "AeroTime — Japon missiles de croisière",
-      "url": "https://www.aerotime.aero/articles/japan-transport-aircraft-cruise-missiles-2029"
+      "label": "AeroTime — Déficit de recrutement chez les contrôleurs aériens",
+      "url": "https://www.aerotime.aero/articles/air-traffic-controller-shortage-why-atc-recruitment-cannot-wait"
     }
   ]
 }
