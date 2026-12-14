@@ -1,156 +1,171 @@
 {
-  "updated": "2026-12-07T16:22:39.833Z",
+  "updated": "2026-12-14T21:42:33.401Z",
   "items": [
     {
-      "cat": "industrie",
-      "label": "INDUSTRIE",
+      "cat": "passager",
+      "label": "PASSAGER",
       "fresh": "< 24 H · FLASH",
-      "title": "AirBaltic : la justice lettone ne trouve aucune infraction administrative",
-      "city": "Lettonie · 7 déc.",
-      "copy": "Le parquet général de Lettonie a conclu son enquête sans déceler d'illégalité dans les choix de la direction d'airBaltic. Les autorités ont précisé qu'il ne leur appartenait pas de juger la rentabilité économique des décisions prises.",
+      "title": "Air France : 5 nouvelles lignes directes pour l'été 2027",
+      "city": "Paris · 14 déc.",
+      "copy": "Air France ouvrira cinq liaisons estivales depuis Paris-CDG vers Stavanger, Gênes, Knock, Cardiff et Salzbourg. Ces liaisons seront opérées en Embraer 190 et Airbus A220.",
       "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-12-07-airbaltic-la-justice-lettone-ne-trouve-rien-dillegal-dans-la-gestion-de-la-compagnie-5280358.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-flotte-Airbus-A220-300-source-aeroport-airBaltic.jpg"
+      "url": "https://www.air-journal.fr/2026-12-14-programme-ete-2027-air-france-lance-stavanger-genes-cardiff-knock-et-salzbourg-depuis-paris-cdg-5281428.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal_Embraer-E190-Air-France_Source-Air-France.jpg"
     },
     {
       "cat": "passager",
       "label": "PASSAGER",
       "fresh": "< 24 H · FLASH",
-      "title": "Fêtes de fin d'année : fort engouement pour la montagne et l'international",
-      "city": "France · 7 déc.",
-      "copy": "Les réservations de fin d'année placent les stations alpines en tête des choix des voyageurs internationaux. Côté départs depuis la France, Londres et la Thaïlande restent très prisées malgré des risques de grève dans les aéroports parisiens.",
+      "title": "Ryanair déploie des bornes de dépôt bagages automatiques",
+      "city": "Europe · 14 déc.",
+      "copy": "Pour anticiper les files d'attente des départs de Noël, Ryanair installe ses bornes en libre-service dans six nouveaux aéroports. Le service couvre désormais plus de 75 % de son réseau.",
       "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-12-07-noel-et-nouvel-an-la-montagne-francaise-seduit-la-thailande-et-londres-tirent-les-envies-dailleurs-5280354.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-montagne-alpes-Bombardier-De-Havilland-DASH-DHC-8-Q400-en-vol-source-SkyAlps.jpg"
+      "url": "https://www.air-journal.fr/2026-12-14-ryanair-deploie-ses-bornes-de-depot-bagages-dans-six-aeroports-pour-en-finir-avec-les-files-dattente-de-noel-5281422.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-passagers-maroc-ryanair-source-ONMT.jpg"
     },
     {
-      "cat": "passager",
-      "label": "PASSAGER",
+      "cat": "technique",
+      "label": "TECHNIQUE",
       "fresh": "< 24 H · FLASH",
-      "title": "China Eastern ouvre une ligne Shanghai-Santiago via Auckland",
-      "city": "Chine / Chili · 7 déc.",
-      "copy": "China Eastern Airlines renforcera sa présence en Amérique du Sud à partir de mai 2027 avec une nouvelle route reliant Shanghai à Santiago du Chili avec escale en Nouvelle-Zélande. Cette liaison proposera deux fréquences hebdomadaires.",
+      "title": "Boeing 777X : nouvel échec lors des tests du moteur GE9X",
+      "city": "États-Unis · 14 déc.",
+      "copy": "Le correctif testé par GE Aerospace pour corriger un défaut du moteur GE9X n'a pas répondu aux exigences requises. Cet échec fait peser de nouvelles incertitudes sur les livraisons prévues en 2027.",
       "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-12-07-china-eastern-relie-la-chine-au-chili-via-auckland-un-second-pont-aerien-vers-lamerique-du-sud-5280350.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-boeing-777-300er-source-China-Eastern-Airlines.jpg"
+      "url": "https://www.air-journal.fr/2026-12-14-boeing-777x-le-correctif-du-ge9x-echoue-aux-tests-le-calendrier-de-2027-de-nouveau-menace-5281424.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-777-9-Sun-PhuQuoc-Airways_Source-Boeing.jpg"
+    },
+    {
+      "cat": "technique",
+      "label": "TECHNIQUE",
+      "fresh": "< 24 H · FLASH",
+      "title": "Panne Microsoft Azure : IndiGo annule près de 300 vols",
+      "city": "Inde · 14 déc.",
+      "copy": "Une défaillance de la plateforme cloud de Microsoft a interrompu le système de réservation de la compagnie indienne IndiGo. L'incident a provoqué la suppression de près de 300 vols ce lundi.",
+      "src": "Air Journal",
+      "url": "https://www.air-journal.fr/2026-12-14-panne-microsoft-azure-le-premier-transporteur-indien-indigo-annule-pres-de-300-vols-ce-lundi-5281419.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal-boeing-787-dreamliner-au-sol-source-facebook-IndiGo.jpg"
     },
     {
       "cat": "industrie",
       "label": "INDUSTRIE",
-      "fresh": "< 24 H · FLASH",
-      "title": "Salon de Zhuhai : Comac engrange 250 commandes mais peine à livrer",
-      "city": "Chine · 7 déc.",
-      "copy": "L'avionneur chinois Comac a annoncé dès l'ouverture du salon 210 commandes de C919 et 40 de C909, principalement portées par des loueurs locaux. Le rythme faible des livraisons cette année nuance toutefois cette annonce commerciale.",
+      "fresh": "RÉCENT",
+      "title": "Air Seychelles attend deux Airbus A321XLR pour se relancer",
+      "city": "Seychelles · 14 déc.",
+      "copy": "Suite aux perturbations de l'espace aérien au Moyen-Orient, les Seychelles cherchent à diversifier leur réseau touristique. La compagnie nationale prévoit d'intégrer deux nouveaux A321XLR.",
       "src": "Air Journal",
-      "url": "https://www.air-journal.fr/2026-12-07-salon-de-zhuhai-comac-annonce-des-commandes-pourjusqua-210-c919-et-40-c909-avec-des-livraisons-qui-restent-a-la-traine-5280348.html",
-      "img": "https://www.air-journal.fr/wp-content/uploads/Air-journal-C929-gros-porteur-COMAC_Source-Comac-UAC.jpg"
+      "url": "https://www.air-journal.fr/2026-12-14-les-seychelles-tourisme-en-reprise-apres-le-choc-du-golfe-air-seychelles-attendent-deux-airbus-a321xlr-5280294.html",
+      "img": "https://www.air-journal.fr/wp-content/uploads/air-journal_Seychelles-plage-vacances©Emirates-Airlines.jpg"
+    },
+    {
+      "cat": "industrie",
+      "label": "INDUSTRIE",
+      "fresh": "RÉCENT",
+      "title": "Somali Airlines reprend ses vols commerciaux après 35 ans",
+      "city": "Somalie · 13 déc.",
+      "copy": "La compagnie aérienne nationale a effectué son vol de reprise entre Mogadiscio et Nairobi en Airbus A320. Elle a transporté 164 passagers à cette occasion.",
+      "src": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi",
+      "img": ""
+    },
+    {
+      "cat": "securite",
+      "label": "SÉCURITÉ",
+      "fresh": "RÉCENT",
+      "title": "Crash d'un hélicoptère militaire indonésien à Java",
+      "city": "Indonésie · 13 déc.",
+      "copy": "Un hélicoptère Bell 412EP de l'armée de terre indonésienne s'est écrasé dans une plantation de thé à West Java. Les six militaires à bord ont perdu la vie.",
+      "src": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/indonesian-army-bell-412-helicopter-crash-west-java",
+      "img": ""
+    },
+    {
+      "cat": "industrie",
+      "label": "INDUSTRIE",
+      "fresh": "RÉCENT",
+      "title": "Uzbekistan Airways s'accorde sur la commande de 25 Boeing 737 MAX",
+      "city": "Ouzbékistan · 14 déc.",
+      "copy": "Boeing et la compagnie nationale d'Ouzbékistan sont parvenus à un accord portant sur 25 appareils 737 MAX. Cette commande s'inscrit dans la modernisation du réseau court et moyen-courrier.",
+      "src": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/boeing-737-max-order-agreement-uzbekistan-airways",
+      "img": "https://www.aerotime.aero/images/2026/12/Uzbekistan-Airways-Boeing-787-8-Dreamliner-1200x800.jpg"
     },
     {
       "cat": "innovation",
       "label": "INNOVATION",
       "fresh": "RÉCENT",
-      "title": "La Royal Navy lancera le drone de combat Talon depuis ses porte-avions dès 2027",
-      "city": "Royaume-Uni · 7 déc.",
-      "copy": "La marine britannique prévoit de tester le démonstrateur de drone de combat à réaction Talon de Northrop Grumman sur ses porte-avions de classe Queen Elizabeth. Ces essais visent à intégrer des aéronefs non pilotés aux opérations navales.",
+      "title": "Drones intercepteurs : la France sélectionne 8 équipes européennes",
+      "city": "France · 14 déc.",
+      "copy": "Dans le cadre du projet ELISA, le ministère des Armées a retenu huit consortia d'industriels européens. Ils développeront de nouvelles solutions de drones dédiées à l'interception.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027",
-      "img": "https://www.aerotime.aero/images/2026/12/Northrop-Grummans-YFQ-48A-Talon-Blue-collaborative-combat-aircraft-demonstrator-1200x800.webp"
+      "url": "https://www.aerotime.aero/articles/france-elisa-interceptor-drone-eight-teams",
+      "img": "https://www.aerotime.aero/images/2026/12/Delairs-ASPIK-interceptor-drone-on-display-at-Eurosatory-2026-in-Paris-France-768x1024.jpg"
     },
     {
-      "cat": "technique",
-      "label": "TECHNIQUE",
+      "cat": "industrie",
+      "label": "INDUSTRIE",
       "fresh": "RÉCENT",
-      "title": "China Southern choisit les moteurs CFM LEAP-1A pour 63 Airbus A320neo",
-      "city": "Chine · 7 déc.",
-      "copy": "La compagnie aérienne China Southern a sélectionné les réacteurs LEAP-1A produits par CFM International pour équiper sa nouvelle flotte d'Airbus de la famille A320neo. Cet accord commercial renforce le partenariat historique entre le motoriste et le transporteur.",
+      "title": "Vietnam Airlines accélère l'arrivée du Boeing 737 MAX 8",
+      "city": "Vietnam · 14 déc.",
+      "copy": "Grâce au démarrage d'un accord de leasing, Vietnam Airlines intégrera son premier Boeing 737 MAX 8 deux ans plus tôt que prévu. L'appareil renforcera sa flotte monocouloir.",
       "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
-      "img": "https://www.aerotime.aero/images/2026/12/China-Southern-CFM-signing-ceremony-1200x800.jpg"
-    },
-    {
-      "cat": "securite",
-      "label": "SÉCURITÉ",
-      "fresh": "RÉCENT",
-      "title": "Escale mystérieuse d'un Boeing 757 du gouvernement américain à Moscou",
-      "city": "Russie · 7 déc.",
-      "copy": "Un Boeing 757-200 exploité par le Département de la Justice des États-Unis s'est posé pendant environ une heure dans la capitale russe. Les motifs précis de ce bref atterrissage n'ont pas été communiqués officiellement.",
-      "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/why-was-a-us-government-757-in-moscow-for-an-hour-nobody-is-saying",
-      "img": "https://www.aerotime.aero/images/2026/12/Department-of-Justice-Boeing-757-223-N874TW-1200x800.jpg"
-    },
-    {
-      "cat": "securite",
-      "label": "SÉCURITÉ",
-      "fresh": "RÉCENT",
-      "title": "Les F-16 ukrainiens interceptent 40 % des drones Shahed à réaction",
-      "city": "Ukraine · 7 déc.",
-      "copy": "Selon le commandement des forces armées ukrainiennes, les chasseurs F-16 abattent près de quatre drones russes sur dix parmi les modèles Shahed à turboréacteur. L'appareil confirme son efficacité en soutien de la défense antiaérienne.",
-      "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/ukraine-f16-russia-jet-powered-shahed-drones",
-      "img": "https://www.aerotime.aero/images/2026/01/2024-08-04T134450Z_917434713_RC2W89AHQB05_RTRMADP_3_UKRAINE-CRISIS-F16-1400x934-1-1200x800.jpg"
-    },
-    {
-      "cat": "formation",
-      "label": "FORMATION",
-      "fresh": "RÉCENT",
-      "title": "Pénurie de contrôleurs aériens : la nécessité d'intensifier le recrutement",
-      "city": "International · 7 déc.",
-      "copy": "La sécurité des vols dépend directement de la gestion de l'espace aérien par la profession de contrôleur aérien. La pénurie d'effectifs actuelle impose l'accélération des campagnes de recrutement et de formation globale.",
-      "src": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/air-traffic-controller-shortage-why-atc-recruitment-cannot-wait",
-      "img": "https://www.aerotime.aero/images/2026/12/airport-control-tower-command-center-with-equipmen-2026-09-23-00-31-29-utc-1-1200x800.jpg"
+      "url": "https://www.aerotime.aero/articles/vietnam-airlines-to-debut-boeing-max-8-two-years-early-after-signing-lease-deal",
+      "img": "https://www.aerotime.aero/images/2026/12/Vietnam-G20-signing-1200x800.jpg"
     }
   ],
   "lexicon": [
     {
-      "term": "C919",
-      "def": "Avion de ligne monocouloir moyen-courrier développé par l'avionneur chinois COMAC pour concurrencer l'Airbus A320 et le Boeing 737. Il constitue la vitrine technologique de l'industrie aéronautique civile chinoise."
+      "term": "GE9X",
+      "def": "Moteur turboréacteur de haute technologie développé par GE Aerospace, conçu spécifiquement pour propulser le futur Boeing 777X. Il s'agit du moteur d'aviation commerciale le plus imposant et le plus puissant jamais construit."
     },
     {
-      "term": "LEAP-1A",
-      "def": "Moteur turboréacteur de nouvelle génération produit par la coentreprise CFM International. Il équipe la famille d'avions de ligne Airbus A320neo et permet de réduire la consommation de carburant et les émissions par rapport aux générations précédentes."
+      "term": "Airbus A321XLR",
+      "def": "Variante à très long rayon d'action (Extra Long Range) de la famille Airbus A321. Cet avion monocouloir permet d'opérer des liaisons transcontinentales directe avec des coûts d'exploitation réduits."
     },
     {
-      "term": "ATC",
-      "def": "Sigle désignant le contrôle de la circulation aérienne (Air Traffic Control). Ce service assure la fluidité et la sécurité des mouvements d'aéronefs au sol et en vol."
+      "term": "Microsoft Azure",
+      "def": "Plateforme informatique d'hébergement en nuage (cloud) exploitée par Microsoft. Les compagnies aériennes l'utilisent notamment pour faire fonctionner leurs plateformes de réservation et leurs systèmes opérationnels."
     },
     {
-      "term": "Drone de combat",
-      "def": "Aéronef militaire télécommandé ou autonome conçu pour exécuter des missions de reconnaissance ou de frappe armée. Ces appareils permettent d'opérer dans des zones à risque sans exposer directement d'équipage humain."
+      "term": "Drone intercepteur",
+      "def": "Aéronef télécommandé ou autonome conçu spécialement pour traquer, engager et détruire d'autres drones en vol. Il est utilisé pour la défense aérienne des infrastructures et espaces protégés."
     }
   ],
   "stat": {
-    "big": "40%",
-    "text": "Les chasseurs F-16 ukrainiens détruisent désormais 40 % des drones Shahed à réaction lancés par la Russie. Ce chiffre publié par le commandement armé illustre le rôle clé de ces aéronefs dans la protection du territoire."
+    "big": "300",
+    "text": "C'est le nombre de vols annulés ce lundi 14 décembre par la compagnie indienne IndiGo en raison d'une panne du service cloud Microsoft Azure. La défaillance a paralysé le système d'enregistrement et de réservation du transporteur."
   },
   "sources": [
     {
-      "label": "Air Journal — Audit judiciaire d'airBaltic",
-      "url": "https://www.air-journal.fr/2026-12-07-airbaltic-la-justice-lettone-ne-trouve-rien-dillegal-dans-la-gestion-de-la-compagnie-5280358.html"
+      "label": "Air France — Nouveau programme été 2027",
+      "url": "https://www.air-journal.fr/2026-12-14-programme-ete-2027-air-france-lance-stavanger-genes-cardiff-knock-et-salzbourg-depuis-paris-cdg-5281428.html"
     },
     {
-      "label": "Air Journal — Commandes de Comac au salon de Zhuhai",
-      "url": "https://www.air-journal.fr/2026-12-07-salon-de-zhuhai-comac-annonce-des-commandes-pourjusqua-210-c919-et-40-c909-avec-des-livraisons-qui-restent-a-la-traine-5280348.html"
+      "label": "Ryanair — Déploiement des bornes automatiques",
+      "url": "https://www.air-journal.fr/2026-12-14-ryanair-deploie-ses-bornes-de-depot-bagages-dans-six-aeroports-pour-en-finir-avec-les-files-dattente-de-noel-5281422.html"
     },
     {
-      "label": "Air Journal — Nouvelle ligne China Eastern vers le Chili",
-      "url": "https://www.air-journal.fr/2026-12-07-china-eastern-relie-la-chine-au-chili-via-auckland-un-second-pont-aerien-vers-lamerique-du-sud-5280350.html"
+      "label": "GE Aerospace & Boeing — Résultats des essais du GE9X",
+      "url": "https://www.air-journal.fr/2026-12-14-boeing-777x-le-correctif-du-ge9x-echoue-aux-tests-le-calendrier-de-2027-de-nouveau-menace-5281424.html"
     },
     {
-      "label": "AeroTime — Démonstrateur de drone Talon sur porte-avions",
-      "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027"
+      "label": "IndiGo — Interruption de service liée à Microsoft Azure",
+      "url": "https://www.air-journal.fr/2026-12-14-panne-microsoft-azure-le-premier-transporteur-indien-indigo-annule-pres-de-300-vols-ce-lundi-5281419.html"
     },
     {
-      "label": "AeroTime — Accord China Southern et CFM International",
-      "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft"
+      "label": "Somali Airlines — Premier vol après 35 ans",
+      "url": "https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi"
     },
     {
-      "label": "AeroTime — Interceptions de drones Shahed par F-16",
-      "url": "https://www.aerotime.aero/articles/ukraine-f16-russia-jet-powered-shahed-drones"
+      "label": "Ministère des Armées — Sélection des projets de drones ELISA",
+      "url": "https://www.aerotime.aero/articles/france-elisa-interceptor-drone-eight-teams"
     },
     {
-      "label": "AeroTime — Déficit de recrutement chez les contrôleurs aériens",
-      "url": "https://www.aerotime.aero/articles/air-traffic-controller-shortage-why-atc-recruitment-cannot-wait"
+      "label": "Uzbekistan Airways — Commande de Boeing 737 MAX",
+      "url": "https://www.aerotime.aero/articles/boeing-737-max-order-agreement-uzbekistan-airways"
+    },
+    {
+      "label": "Vietnam Airlines — Accord de location de Boeing 737 MAX 8",
+      "url": "https://www.aerotime.aero/articles/vietnam-airlines-to-debut-boeing-max-8-two-years-early-after-signing-lease-deal"
     }
   ]
 }
